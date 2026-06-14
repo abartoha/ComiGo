@@ -1,0 +1,5 @@
+{
+  "name": "ComiGo",
+  "description": "Minimalistic and sleek CBR/CBZ reader with deep obsidian styling, smooth horizontal transitions, doubletap zooming, and storage folder import.",
+  "requestFramePermissions": []
+}
